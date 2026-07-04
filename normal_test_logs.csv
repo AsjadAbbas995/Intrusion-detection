@@ -1,0 +1,12 @@
+session_id,network_packet_size,protocol_type,login_attempts,session_duration,encryption_used,ip_reputation_score,failed_logins,browser_type,unusual_time_access
+SID_10001,450,TCP,1,1800,AES,0.95,0,Chrome,0
+SID_10002,520,TCP,2,1500,AES,0.90,0,Firefox,0
+SID_10003,600,UDP,5,200,DES,0.30,3,Edge,1
+SID_10004,470,TCP,1,1600,AES,0.92,0,Chrome,0
+SID_10005,700,UDP,6,100,DES,0.25,2,Firefox,1
+SID_10006,430,TCP,2,1700,AES,0.97,0,Edge,0
+SID_10007,650,UDP,4,120,DES,0.40,1,Chrome,1
+SID_10008,480,TCP,1,1400,AES,0.93,0,Firefox,0
+SID_10009,680,UDP,5,150,DES,0.35,2,Edge,1
+SID_10010,460,TCP,2,1550,AES,0.96,0,Chrome,0
+
